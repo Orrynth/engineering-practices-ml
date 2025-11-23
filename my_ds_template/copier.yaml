@@ -1,0 +1,7 @@
+project_name:
+  type: str
+  default: my_ds_project
+
+author:
+  type: str
+  default: Your Name
